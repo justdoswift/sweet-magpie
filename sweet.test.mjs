@@ -36,7 +36,7 @@ test("registers Sweet with its own agent directory and startup model in settings
 
 test("declares the community Agent entry and no host plugin", () => {
   const pkg = JSON.parse(readFileSync(new URL("./package.json", import.meta.url), "utf8"))
-  expect(pkg.name).toBe("@magpie-community/agent-sweet")
+  expect(pkg.name).toBe("sweet-magpie")
   expect(pkg.magpie.agent).toBe("./sweet.agent.js")
   expect(pkg.main).toBeUndefined()
   expect(pkg.dependencies).toBeUndefined()

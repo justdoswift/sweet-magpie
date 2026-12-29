@@ -14,7 +14,7 @@ magpie plugin add github:justdoswift/sweet-magpie
 # or from a local checkout
 magpie plugin add "$PWD"
 # or once published to npm
-magpie plugin add @magpie-community/agent-sweet
+magpie plugin add sweet-magpie
 ```
 
 Then pick a model for **Sweet** on magpie's Agents page (or `magpie sweet <model>`). Disconnecting restores what Sweet had before.
@@ -33,4 +33,4 @@ bun test sweet.test.mjs
 npm publish --registry https://registry.npmjs.org --access public
 ```
 
-The npm package name is `@magpie-community/agent-sweet` (scope owned by the magpie community maintainers).
+The npm package name is `sweet-magpie`.

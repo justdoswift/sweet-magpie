@@ -1,5 +1,5 @@
 {
-  "name": "@magpie-community/agent-sweet",
+  "name": "sweet-magpie",
   "version": "0.1.0",
   "description": "Sweet as a Magpie agent: Magpie's endpoint and model catalog in ~/.sweet/agent/models.json, and the model Sweet starts on in settings.json",
   "type": "module",
